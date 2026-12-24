@@ -31,6 +31,38 @@ const DESTINATARIOS = {
             "Espero que cumplas todas tus metas. 🎄✨",
         regaloUrl: "https://www.youtube.com/watch?v=5VjmlEk0uUI&list=RD5VjmlEk0uUI&start_radio=1"
     },
+    aaron: {
+        saludo: "Hola, Aaron",
+        carta:
+            "Feliz Navidad, Aaron. Gracias por ser mi amigo en el instituto, me demostraste que eres alguien de confianza. \n\n" +
+            "Este día te deseo lo mejor y que sigas mejorando en la carrera. \n\n" +
+            "Espero que cumplas tus objetivos. 🧑‍💻🎁",
+        regaloUrl: "https://www.youtube.com/watch?v=8DyziWtkfBw&list=RD8DyziWtkfBw&start_radio=1"
+    },
+    jimmy: {
+        saludo: "Hola, Jimmy",
+        carta:
+            "Feliz Navidad, papu. Gracias por ser el mejor amigo que está en las buenas y en las malas. \n\n" +
+            "Deseo de todo corazón que cumplas tus deseos, tus sueños, jamás te rindas. 🗿 \n\n" +
+            "Ojalá que podamos cumplir esa idea de ser roomies. 👻🎁🧑‍💻",
+        regaloUrl: "https://www.youtube.com/watch?v=5wWd1a5U3vE&list=RD5wWd1a5U3vE&start_radio=1"
+    },
+    jose: {
+        saludo: "Hola, Jose",
+        carta:
+         "Feliz Navidad, papu. Gracias por los momentos de locura y alegría que pasamos cuando estuvimos juntos. \n\n" +
+         "Deseo que pronto nos podamos reencontrar para hacer cosas más grandes, cumple tus sueños y metas. \n\n" +
+         "Ojalá que podamos cumplir esa idea de ser roomies. 🗿🧑‍💻🎁",
+         regaloUrl: "https://www.youtube.com/watch?v=5wWd1a5U3vE&list=RD5wWd1a5U3vE&start_radio=1"
+    },
+    francesca: {
+        saludo: "Hola, Franchesca",
+        carta:
+            "Feliz Navidad, Francis. Gracias por apoyarme cuando más lo necesitaba, me demostraste que eres una buena persona. \n\n" +
+        "Deseo que seas feliz y cumplas tus metas. \n\n" +
+        "Ojalá que el tiempo nos haga reencontrarnos de nuevo. 🗿🎄",
+        regaloUrl: "https://www.youtube.com/watch?v=erG5rgNYSdk&list=RD5wWd1a5U3vE&index=3"
+    },
 };
 
 function esUrlSegura(url) {
