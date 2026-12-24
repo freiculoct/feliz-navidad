@@ -1,7 +1,7 @@
 const btnMusica = document.getElementById("btn-musica");
 const iconoMusica = document.getElementById("icono-musica");
 
-const musica = new Audio("/audio/Chaska Ñawi Niñucha.mp3");
+const musica = new Audio("/audio/chaska-nawi-ninucha.mp3");
 musica.loop = true;
 
 let pausadoPorUsuario = false;
