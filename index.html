@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Navidad</title>
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <main>
+        <header>
+            <div class="d-flex justify-content-end">
+                <button id="btn-musica" class="btn rounded-pill" type="button" aria-label="Reproducir audio"
+                    aria-pressed="false">
+                    <i id="icono-musica" class="bi bi-play-fill text-white fs-4"></i>
+                </button>
+            </div>
+        </header>
+        <h1 class="text-center fw-bold text-white">✨Feliz Navidad✨</h1>
+        <!-- Nacimiento de Jesus -->
+        <section>
+            <div class="text-center">
+                <img src="img/nac-jesus.webp" alt="Nacimiento de Jesús" class="img-fluid">
+            </div>
+        </section>
+        <!-- Arbol de Navidad -->
+        <section>
+            <div class="text-center">
+                <img src="img/arbol-navidad.webp" alt="Arbol de navidad con regalos" class="img-fluid">
+            </div>
+        </section>
+        <!-- Carta y regalo -->
+        <section>
+            <div class="container text-center">
+                <div class="row justify-content-evenly">
+                    <div class="col-12 col-md-4">
+                        <img src="img/carta.webp" alt="Carta de navidad" class="img-fluid">
+                        <button type="button" class="btn btn-danger mb-5 btn-lg rounded-pill fw-semibold"
+                            data-bs-toggle="modal" data-bs-target="#abrirCarta">
+                            Abrir carta
+                        </button>
+                        <!-- Modal -->
+                        <div class="modal fade" id="abrirCarta" tabindex="-1" aria-labelledby="abrirCartaTitulo">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+                                        <h2 class="modal-title fs-5" id="abrirCartaTitulo">Hola</h2>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                            aria-label="Close"></button>
+                                    </div>
+                                    <div class="modal-body text-start">
+                                        <p id="mensaje-carta">
+                                            Hoy es el día en que podemos reunirnos y compartir momentos inolvidables,
+                                            ya sea con la familia o con amigos, con nuestras mascotas o estando en soledad.
+                                            <br><br>
+                                            Lo importante de esta fecha es el espíritu que uno tiene el día de hoy, de la esperanza de que nuestros
+                                            sueños se cumplan y poder compartir amor y cariño.
+                                            <br><br>
+                                            Además se celebra el nacimiento de Jesús.
+                                            Por todo eso te deseo una Feliz Navidad!. ✨✨
+                                        </p>
+                                    </div>
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-danger fw-semibold"
+                                            data-bs-dismiss="modal">Cerrar</button>
+                                        <button type="button" class="btn btn-success fw-semibold"
+                                            data-bs-dismiss="modal">Gracias</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <img src="img/regalo.webp" alt="Regalo de navidad" class="img-fluid">
+                        <a id="link-regalo" href="https://www.youtube.com/watch?v=a2Ry5651Trc&list=RDa2Ry5651Trc&start_radio=1"
+                            target="_blank" rel="noopener noreferrer"
+                            class="btn btn-danger mb-5 btn-lg rounded-pill fw-semibold">
+                            Abrir regalo
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Juego -->
+        <section id="minijuego-tetris" class="seccion-juego">
+            <h2 class="text-white">Tetris navideño</h2>
+            <p class="text-white">Haz clic dentro del tablero para enfocar los controles (flechas y espacio).</p>
+
+            <div class="marco-juego">
+                <iframe src="./juego/build/web/index.html" title="Tetris en Pygame" loading="lazy" allow="autoplay"
+                    sandbox="allow-scripts allow-same-origin allow-pointer-lock"></iframe>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/nextapps-de/snowflake@master/snowflake.min.js"></script>
+    <script src="js/musica.js" defer></script>
+    <script src="js/regalos.js" defer></script>
+</body>
+
+</html>
