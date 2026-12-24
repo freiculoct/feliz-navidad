@@ -62,9 +62,11 @@
                                     <div class="modal-body text-start">
                                         <p id="mensaje-carta">
                                             Hoy es el día en que podemos reunirnos y compartir momentos inolvidables,
-                                            ya sea con la familia o con amigos, con nuestras mascotas o estando en soledad.
+                                            ya sea con la familia o con amigos, con nuestras mascotas o estando en
+                                            soledad.
                                             <br><br>
-                                            Lo importante de esta fecha es el espíritu que uno tiene el día de hoy, de la esperanza de que nuestros
+                                            Lo importante de esta fecha es el espíritu que uno tiene el día de hoy, de
+                                            la esperanza de que nuestros
                                             sueños se cumplan y poder compartir amor y cariño.
                                             <br><br>
                                             Además se celebra el nacimiento de Jesús.
@@ -83,7 +85,8 @@
                     </div>
                     <div class="col-12 col-md-4">
                         <img src="img/regalo.webp" alt="Regalo de navidad" class="img-fluid">
-                        <a id="link-regalo" href="https://www.youtube.com/watch?v=a2Ry5651Trc&list=RDa2Ry5651Trc&start_radio=1"
+                        <a id="link-regalo"
+                            href="https://www.youtube.com/watch?v=a2Ry5651Trc&list=RDa2Ry5651Trc&start_radio=1"
                             target="_blank" rel="noopener noreferrer"
                             class="btn btn-danger mb-5 btn-lg rounded-pill fw-semibold">
                             Abrir regalo
@@ -92,14 +95,65 @@
                 </div>
             </div>
         </section>
-        <!-- Juego -->
-        <section id="minijuego-tetris" class="seccion-juego">
-            <h2 class="text-white">Tetris navideño</h2>
-            <p class="text-white">Haz clic dentro del tablero para enfocar los controles (flechas y espacio).</p>
+        <!-- Morphing Navideño 8-bit -->
+        <section class="container text-center my-5">
+            <div class="stage mx-auto my-3 d-flex align-items-center justify-content-center">
+                <svg class="holiday-svg pixel-art" viewBox="0 0 16 16" width="192" height="192"
+                    shape-rendering="crispEdges" role="img"
+                    aria-label="Animación 8-bit infinita de bola de nieve, estrella, árbol y caja de regalo con cintas">
+                    <!-- 1. Bola de nieve -->
+                    <g class="shape shape-snowball">
+                        <rect x="5" y="2" width="6" height="1" fill="#e7f5ff" />
+                        <rect x="3" y="3" width="10" height="1" fill="#e7f5ff" />
+                        <rect x="2" y="4" width="12" height="8" fill="#e7f5ff" />
+                        <rect x="3" y="12" width="10" height="1" fill="#d0ebff" />
+                        <rect x="5" y="13" width="6" height="1" fill="#a5d8ff" />
+                        <!-- Brillo pixelado -->
+                        <rect x="4" y="5" width="2" height="2" fill="#ffffff" />
+                        <rect x="6" y="4" width="1" height="1" fill="#ffffff" />
+                    </g>
 
-            <div class="marco-juego">
-                <iframe src="./juego/build/web/index.html" title="Tetris en Pygame" loading="lazy" allow="autoplay"
-                    sandbox="allow-scripts allow-same-origin allow-pointer-lock"></iframe>
+                    <!-- 2. Estrella -->
+                    <g class="shape shape-star">
+                        <rect x="7" y="1" width="2" height="2" fill="#ffe066" />
+                        <rect x="6" y="3" width="4" height="2" fill="#ffd43b" />
+                        <rect x="1" y="5" width="14" height="2" fill="#ffd43b" />
+                        <rect x="3" y="7" width="10" height="2" fill="#fab005" />
+                        <rect x="4" y="9" width="8" height="2" fill="#fab005" />
+                        <rect x="3" y="11" width="3" height="2" fill="#f59f00" />
+                        <rect x="10" y="11" width="3" height="2" fill="#f59f00" />
+                        <rect x="2" y="13" width="2" height="1" fill="#f08c00" />
+                        <rect x="12" y="13" width="2" height="1" fill="#f08c00" />
+                    </g>
+
+                    <!-- 3. Árbol -->
+                    <g class="shape shape-tree">
+                        <rect x="7" y="1" width="2" height="2" fill="#51cf66" />
+                        <rect x="5" y="3" width="6" height="2" fill="#40c057" />
+                        <rect x="4" y="5" width="8" height="2" fill="#2f9e44" />
+                        <rect x="3" y="7" width="10" height="2" fill="#2b8a3e" />
+                        <rect x="2" y="9" width="12" height="2" fill="#2b8a3e" />
+                        <rect x="1" y="11" width="14" height="2" fill="#237032" />
+                        <!-- Tronco -->
+                        <rect x="6" y="13" width="4" height="2" fill="#8b5a2b" />
+                    </g>
+
+                    <!-- 4. Caja de regalo con cintas y moño -->
+                    <g class="shape shape-gift">
+                        <!-- Moño -->
+                        <rect x="4" y="2" width="3" height="2" fill="#ffe066" />
+                        <rect x="9" y="2" width="3" height="2" fill="#ffe066" />
+                        <rect x="7" y="3" width="2" height="2" fill="#fab005" />
+                        <!-- Tapa -->
+                        <rect x="2" y="4" width="12" height="2" fill="#c92a2a" />
+                        <!-- Cuerpo -->
+                        <rect x="3" y="6" width="10" height="8" fill="#e03131" />
+                        <!-- Cinta vertical -->
+                        <rect x="7" y="4" width="2" height="10" fill="#ffd43b" />
+                        <!-- Cinta horizontal -->
+                        <rect x="3" y="9" width="10" height="2" fill="#ffd43b" />
+                    </g>
+                </svg>
             </div>
         </section>
     </main>
