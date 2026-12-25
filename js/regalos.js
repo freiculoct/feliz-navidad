@@ -68,7 +68,8 @@ const DESTINATARIOS = {
         carta:
             "Feliz Navidad, Ari. Gracias por ser mi amiga en el instituto, y por permitirme tener la oportunidad de ayudarte. \n\n" +
             "Deseo que sigas aprendiendo y cumplas todas tus metas. \n\n" +
-            "Ojalá que nos sigamos viendo en el siguiente ciclo. 👻🧑‍💻🎄"
+            "Ojalá que nos sigamos viendo en el siguiente ciclo. 👻🧑‍💻🎄",
+        regaloUrl: "https://www.youtube.com/watch?v=BqnG_Ei35JE&list=RDBqnG_Ei35JE&start_radio=1"
     }
 };
 
