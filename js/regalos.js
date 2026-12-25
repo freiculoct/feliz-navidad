@@ -59,10 +59,17 @@ const DESTINATARIOS = {
         saludo: "Hola, Franchesca",
         carta:
             "Feliz Navidad, Francis. Gracias por apoyarme cuando más lo necesitaba, me demostraste que eres una buena persona. \n\n" +
-        "Deseo que seas feliz y cumplas tus metas. \n\n" +
-        "Ojalá que el tiempo nos haga reencontrarnos de nuevo. 🗿🎄",
+            "Deseo que seas feliz y cumplas tus metas. \n\n" +
+            "Ojalá que el tiempo nos haga reencontrarnos de nuevo. 🗿🎄",
         regaloUrl: "https://www.youtube.com/watch?v=erG5rgNYSdk&list=RD5wWd1a5U3vE&index=3"
     },
+    ariana: {
+        saludo: "Hola, Ari",
+        carta:
+            "Feliz Navidad, Ari. Gracias por ser mi amiga en el instituto, y por permitirme tener la oportunidad de ayudarte. \n\n" +
+            "Deseo que sigas aprendiendo y cumplas todas tus metas. \n\n" +
+            "Ojalá que nos sigamos viendo en el siguiente ciclo. 👻🧑‍💻🎄"
+    }
 };
 
 function esUrlSegura(url) {
